@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/profiledynamic/static/css/main.5d32d3cb.css",
-    "main.js": "/profiledynamic/static/js/main.21303032.js",
-    "static/js/453.8192822f.chunk.js": "/profiledynamic/static/js/453.8192822f.chunk.js",
-    "static/media/pushpa.jpg": "/profiledynamic/static/media/pushpa.33be34725b8ac212b129.jpg",
-    "index.html": "/profiledynamic/index.html",
-    "main.5d32d3cb.css.map": "/profiledynamic/static/css/main.5d32d3cb.css.map",
-    "main.21303032.js.map": "/profiledynamic/static/js/main.21303032.js.map",
-    "453.8192822f.chunk.js.map": "/profiledynamic/static/js/453.8192822f.chunk.js.map"
+    "main.css": "/dr-pushpa-mohan/static/css/main.5d32d3cb.css",
+    "main.js": "/dr-pushpa-mohan/static/js/main.2c688ede.js",
+    "static/js/453.8192822f.chunk.js": "/dr-pushpa-mohan/static/js/453.8192822f.chunk.js",
+    "static/media/pushpa.jpg": "/dr-pushpa-mohan/static/media/pushpa.33be34725b8ac212b129.jpg",
+    "index.html": "/dr-pushpa-mohan/index.html",
+    "main.5d32d3cb.css.map": "/dr-pushpa-mohan/static/css/main.5d32d3cb.css.map",
+    "main.2c688ede.js.map": "/dr-pushpa-mohan/static/js/main.2c688ede.js.map",
+    "453.8192822f.chunk.js.map": "/dr-pushpa-mohan/static/js/453.8192822f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5d32d3cb.css",
-    "static/js/main.21303032.js"
+    "static/js/main.2c688ede.js"
   ]
 }
