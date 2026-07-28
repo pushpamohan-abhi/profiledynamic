@@ -3,7 +3,7 @@ import { doc, getDoc } from "firebase/firestore";
 import { db } from "../firebase";
 
 import "./Home.css";
-import pushpa from "./images/pushpa.jpg";
+import pushpa from "./images/pushpa.jpeg";
 
 function Home() {
 
