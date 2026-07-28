@@ -1,0 +1,81 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   ROLES & RESPONSIBILITIES
+========================== */
+
+.roles-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    font-family: 'Poppins', sans-serif;
+}
+
+.roles-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: #0D47A1;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.roles-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.roles-list li {
+    background: linear-gradient(135deg, #F4F8FF, #E3F2FD);
+    border-left: 8px solid #1565C0;
+    margin-bottom: 20px;
+    padding: 20px 30px;
+    border-radius: 15px;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.8;
+    color: #2C3E50;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.roles-list li:hover {
+    transform: translateX(8px);
+    background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+    box-shadow: 0 8px 20px rgba(21,101,192,0.25);
+}
+
+.loading-text {
+    text-align: center;
+    font-size: 22px;
+    color: #1565C0;
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .roles-container {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .roles-title {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .roles-list li {
+        font-size: 17px;
+        padding: 18px 20px;
+    }
+}

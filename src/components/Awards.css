@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.awards-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+}
+
+.awards-title {
+    text-align: center;
+    color: #0D47A1;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.award-section {
+    margin-bottom: 50px;
+}
+
+.award-section h2 {
+    color: #1565C0;
+    font-size: 28px;
+    margin-bottom: 25px;
+    border-left: 6px solid #1565C0;
+    padding-left: 15px;
+    font-weight: 600;
+}
+
+.award-list {
+    list-style: none;
+    padding: 0;
+}
+
+.award-list li {
+    background: linear-gradient(135deg, #F4F8FF, #E3F2FD);
+    border-left: 8px solid #1565C0;
+    margin-bottom: 20px;
+    padding: 20px 25px;
+    border-radius: 15px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.award-list li:hover {
+    background: #E3F2FD;
+    transform: translateX(8px);
+}
+
+.loading-text {
+    text-align: center;
+    font-size: 20px;
+    color: #1565C0;
+    margin-top: 30px;
+    font-weight: 500;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .awards-container {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .awards-title {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .award-section h2 {
+        font-size: 22px;
+    }
+
+    .award-list li {
+        font-size: 16px;
+        padding: 15px 20px;
+    }
+}

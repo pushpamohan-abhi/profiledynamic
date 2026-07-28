@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "profile-bb62d",
+    "Pushpamohan": "profile-bb62d"
+  },
+  "targets": {
+    "profile-bb62d": {
+      "hosting": {
+        "portfolio": [
+          "dr-pushpa-mohan"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

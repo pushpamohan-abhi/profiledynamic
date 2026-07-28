@@ -1,0 +1,159 @@
+.navbar {
+    background: #1565C0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+/* Main Menu Links */
+.nav-links a,
+.dropbtn {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-links a:hover,
+.dropbtn:hover {
+    color: #E3F2FD;
+}
+
+/* Dropdown Container */
+.dropdown {
+    position: relative;
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 300px;
+    max-height: 350px;   /* IMPORTANT */
+    overflow-y: auto;    /* IMPORTANT */
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    z-index: 9999;
+}
+/* Dropdown Links */
+.dropdown-content a {
+    color: #1565C0 !important;
+    padding: 12px 18px;
+    display: block;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: #E3F2FD;
+}
+
+/* IMPORTANT: Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+/* ===== Mobile Responsive Design ===== */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a,
+    .dropbtn {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .dropdown-content {
+        position: static;
+        min-width: 100%;
+        max-height: 250px;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .dropdown-content a {
+        white-space: normal;
+    }
+}
+/* Hide menu icon on desktop */
+.menu-icon {
+    display: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #1565C0;
+        margin-top: 15px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .dropdown-content {
+        position: static;
+        min-width: 100%;
+    }
+}

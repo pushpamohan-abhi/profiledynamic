@@ -1,0 +1,128 @@
+/* ===========================
+   EDUCATION PAGE
+=========================== */
+
+.education-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.education-title {
+    text-align: center;
+    color: #1565C0;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.education-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.education-list li {
+    background: #F4F8FF;
+    margin-bottom: 20px;
+    padding: 20px 25px;
+    border-left: 6px solid #1565C0;
+    border-radius: 12px;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #333;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.education-list li:hover {
+    background: #E3F2FD;
+    transform: translateX(8px);
+}
+
+
+/* ===========================
+   EDUCATIONAL QUALIFICATION TABLE
+=========================== */
+
+.education-page {
+    width: 95%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.education-heading {
+    text-align: center;
+    font-size: 42px;
+    color: #1565C0;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.edu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.edu-table th {
+    background-color: #1565C0;
+    color: white;
+    padding: 15px;
+    border: 2px solid #0D47A1;
+    text-align: center;
+    font-size: 18px;
+}
+
+.edu-table td {
+    border: 1px solid #B0BEC5;
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+    line-height: 1.8;
+}
+
+.edu-table tr:nth-child(even) {
+    background-color: #F5F9FF;
+}
+
+.edu-table tr:hover {
+    background-color: #E3F2FD;
+}
+
+/* Column Widths */
+
+.edu-table th:nth-child(1),
+.edu-table td:nth-child(1) {
+    width: 15%;
+}
+
+.edu-table th:nth-child(2),
+.edu-table td:nth-child(2) {
+    width: 30%;
+}
+
+.edu-table th:nth-child(3),
+.edu-table td:nth-child(3) {
+    width: 20%;
+}
+
+.edu-table th:nth-child(4),
+.edu-table td:nth-child(4) {
+    width: 15%;
+}
+
+.edu-table th:nth-child(5),
+.edu-table td:nth-child(5) {
+    width: 20%;
+}

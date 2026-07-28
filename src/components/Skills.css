@@ -1,0 +1,83 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================
+   SKILLS & EXPERTISE
+========================== */
+
+.skills-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    font-family: 'Poppins', sans-serif;
+}
+
+.skills-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: #0D47A1;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills-list li {
+    background: linear-gradient(135deg, #F4F8FF, #E3F2FD);
+    border-left: 8px solid #1565C0;
+    margin-bottom: 25px;
+    padding: 22px 30px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.9;
+    color: #2C3E50;
+    text-align: justify;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.skills-list li:hover {
+    transform: translateX(10px);
+    background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+    box-shadow: 0 8px 20px rgba(21,101,192,0.25);
+}
+
+.loading-text {
+    text-align: center;
+    font-size: 22px;
+    color: #1565C0;
+    font-weight: 500;
+}
+
+
+/* Mobile View */
+
+@media (max-width: 768px) {
+
+    .skills-container {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .skills-title {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .skills-list li {
+        font-size: 18px;
+        padding: 18px 20px;
+    }
+}

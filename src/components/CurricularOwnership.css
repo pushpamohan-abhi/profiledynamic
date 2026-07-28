@@ -1,0 +1,76 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ===========================
+   CURRICULAR OWNERSHIP PAGE
+=========================== */
+
+.curricular-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+    font-family: 'Poppins', sans-serif;
+}
+
+.curricular-title {
+    text-align: center;
+    color: #0D47A1;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.curricular-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.curricular-list li {
+    background: #F4F8FF;
+    border-left: 6px solid #1565C0;
+    margin-bottom: 20px;
+    padding: 20px 30px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.8;
+    color: #2C3E50;
+    text-align: justify;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.curricular-list li:hover {
+    background: #E3F2FD;
+    transform: translateX(8px);
+    box-shadow: 0 5px 15px rgba(21,101,192,0.2);
+}
+
+
+/* Mobile View */
+
+@media (max-width: 768px) {
+
+    .curricular-container {
+        width: 95%;
+        padding: 25px;
+    }
+
+    .curricular-title {
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    .curricular-list li {
+        font-size: 18px;
+        padding: 15px 20px;
+    }
+}
