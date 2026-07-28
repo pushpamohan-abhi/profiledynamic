@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/dr-pushpa-mohan/static/css/main.5d32d3cb.css",
-    "main.js": "/dr-pushpa-mohan/static/js/main.2c688ede.js",
+    "main.js": "/dr-pushpa-mohan/static/js/main.24f1c8bb.js",
     "static/js/453.8192822f.chunk.js": "/dr-pushpa-mohan/static/js/453.8192822f.chunk.js",
-    "static/media/pushpa.jpg": "/dr-pushpa-mohan/static/media/pushpa.33be34725b8ac212b129.jpg",
+    "static/media/pushpa.jpeg": "/dr-pushpa-mohan/static/media/pushpa.544c027873110dd71a2c.jpeg",
     "index.html": "/dr-pushpa-mohan/index.html",
     "main.5d32d3cb.css.map": "/dr-pushpa-mohan/static/css/main.5d32d3cb.css.map",
-    "main.2c688ede.js.map": "/dr-pushpa-mohan/static/js/main.2c688ede.js.map",
+    "main.24f1c8bb.js.map": "/dr-pushpa-mohan/static/js/main.24f1c8bb.js.map",
     "453.8192822f.chunk.js.map": "/dr-pushpa-mohan/static/js/453.8192822f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.5d32d3cb.css",
-    "static/js/main.2c688ede.js"
+    "static/js/main.24f1c8bb.js"
   ]
 }
